@@ -1,0 +1,7 @@
+/* bgImg */
+body {
+    background-image: url("../imgs/02.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
